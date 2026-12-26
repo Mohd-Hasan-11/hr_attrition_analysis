@@ -39,11 +39,11 @@ The Power BI report has two pages.
 
 **Overview** shows the headline KPIs and the three headline cuts: tenure, department and overtime.
 
-![Overview](images/Overview.png)
+![Overview](screenshots/Overview.png)
 
 **Risk Drivers** shows where the risk is concentrated: job role, the job level by overtime matrix, each department's share of leavers, and the attrition curve by years at company.
 
-![Risk Drivers](images/Risk_drivers.png)
+![Risk Drivers](screenshots/Risk_drivers.png)
 
 Design choices:
 - Orange means "above the company average (16.1%)" on every chart, and grey means at or below it.
