@@ -157,7 +157,7 @@ HR_Attriton_Analysis_Project/
 │   ├── raw
 │   └── cleaned
 ├── sql/
-│   ├── 01_cleaning.sql
+│   ├── 01_audit_&_clean.sql
 │   └── 02_attrition_analysis.sql
 ├── powerbi/
 │   └── hr_attrition_dashboard.pbix
@@ -172,7 +172,7 @@ HR_Attriton_Analysis_Project/
 
 1. Create a database named `hr_analytics` in SQL Server.
 2. Load the CSV into a table called `hr_raw` (use `BULK INSERT` with `FIRSTROW = 2`, because the file starts with a hidden BOM character).
-3. Run `sql/01_cleaning.sql` to build `hr_clean`.
+3. Run `sql/01_audit_&_clean.sql` to build `hr_clean`.
 4. Run `sql/02_attrition_analysis.sql` one query at a time and compare against the findings above. Query 1 should return **1,470 employees, 237 leavers, 16.1%**.
 5. Open `powerbi/hr_attrition_dashboard.pbix`, point the data source at your `hr_analytics.hr_clean` table, and refresh.
 
